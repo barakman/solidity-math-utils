@@ -338,7 +338,7 @@ The dynamic-curve method was conceived by [Bancor](https://github.com/bancorprot
 ### Prerequisites
 
 - `node 22.21.0`
-- `pnpm 8.9.2`
+- `pnpm 12.23.0`
 
 ### Installation
 

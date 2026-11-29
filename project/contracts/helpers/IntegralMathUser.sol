@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: SEE LICENSE IN LICENSE
-pragma solidity ^0.8.38;
+pragma solidity ^0.8.39;
 
 import "../IntegralMath.sol";
 
