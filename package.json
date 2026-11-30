@@ -1,6 +1,6 @@
 {
     "name": "solidity-math-utils",
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "Solidity Mathematical Utilities",
     "repository": {
         "type": "git",
